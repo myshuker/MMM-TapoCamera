@@ -1,0 +1,6 @@
+.tapo { position: relative; background: #111; min-height: 60px; border-radius: 6px; overflow: hidden; }
+.tapo-video { display: block; width: 100%; height: auto; }
+.tapo-video:not([src]) { min-height: 120px; }
+.tapo-status { position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px; }
+.tapo-label { position: absolute; left: 8px; bottom: 6px; font-size: 14px; color: #fff; text-shadow: 0 0 4px #000; }
+.tapo-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #f44336; margin-right: 6px; }
